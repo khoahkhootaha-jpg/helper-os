@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="helper_bg_obsidian">#060A12</color>
+    <color name="helper_surface_panel">#0D1422</color>
+    <color name="helper_surface_elevated">#141E30</color>
+    <color name="helper_border_hairline">#1E2C45</color>
+
+    <color name="helper_cyan_core">#22D3EE</color>
+    <color name="helper_cyan_dim">#0E7490</color>
+    <color name="helper_amber_think">#F59E0B</color>
+    <color name="helper_emerald_speak">#34D399</color>
+    <color name="helper_rose_alert">#F43F5E</color>
+
+    <color name="helper_text_primary">#F1F5F9</color>
+    <color name="helper_text_secondary">#94A3B8</color>
+    <color name="helper_text_muted">#64748B</color>
+</resources>

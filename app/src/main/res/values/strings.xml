@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HELPER OS</string>
+    <string name="state_idle">Tap face or say "Hey Helper"</string>
+    <string name="state_listening">Listening…</string>
+    <string name="state_thinking">Thinking locally…</string>
+    <string name="state_speaking">Speaking</string>
+    <string name="state_error">Check voice or model</string>
+
+    <string name="cd_face_trigger">Tap HELPER face to speak or interrupt</string>
+    <string name="cd_system_drawer">Open launcher apps, model, memory, and settings</string>
+    <string name="cd_caption_button">Toggle optional text overlay</string>
+
+    <string name="notification_listener_label">HELPER OS Notification Bridge</string>
+    <string name="accessibility_service_label">HELPER OS Navigation Assistant</string>
+    <string name="accessibility_service_description">Optional accessibility service activated only by you. Used solely to run spoken global navigation commands (Home, Back, Recents, Quick Settings, Lock Screen). Never reads screen text or collects private data.</string>
+
+    <string name="permission_rationale_title">Microphone Access Required</string>
+    <string name="permission_rationale_body">HELPER OS is voice-first. Allow microphone access so HELPER can hear your voice commands and optional offline wake-word trigger.</string>
+    <string name="permission_settings_cta">Open Settings</string>
+    <string name="permission_grant_cta">Allow</string>
+    <string name="permission_cancel_cta">Not Now</string>
+</resources>

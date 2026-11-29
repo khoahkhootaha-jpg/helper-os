@@ -1,0 +1,40 @@
+name: Build HELPER OS Release APK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK & NDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android NDK 27 & CMake
+        run: |
+          sdkmanager "platforms;android-36" "build-tools;35.0.1" "ndk;27.2.12479018" "cmake;3.22.1"
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
+
+      - name: Build Release APK (arm64-v8a)
+        run: gradle assembleRelease --no-daemon
+
+      - name: Upload HELPER-OS.apk
+        uses: actions/upload-artifact@v4
+        with:
+          name: HELPER-OS-APK
+          path: app/build/outputs/apk/release/*.apk

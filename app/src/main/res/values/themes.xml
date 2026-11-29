@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HelperOS" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/helper_bg_obsidian</item>
+        <item name="android:statusBarColor">@color/helper_bg_obsidian</item>
+        <item name="android:navigationBarColor">@color/helper_bg_obsidian</item>
+        <item name="colorPrimary">@color/helper_cyan_core</item>
+        <item name="colorOnPrimary">@color/helper_bg_obsidian</item>
+        <item name="colorSurface">@color/helper_surface_panel</item>
+        <item name="colorOnSurface">@color/helper_text_primary</item>
+    </style>
+</resources>
