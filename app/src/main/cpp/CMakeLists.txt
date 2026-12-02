@@ -44,7 +44,7 @@ target_include_directories(helper-llama PRIVATE
 
 target_link_libraries(helper-llama PRIVATE
     llama
-    common
+    llama-common
     android
     log
 )
